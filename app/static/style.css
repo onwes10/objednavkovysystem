@@ -1,0 +1,382 @@
+/* ============================
+   Základní styly (desktop)
+============================ */
+body {
+  background-color: #191919 !important;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  padding-top: 70px;
+}
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1919198c;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;       /* vertikální centrování */
+  justify-content: center;   /* horizontální centrování celého obsahu */
+  gap: 40px;                 /* mezera mezi logem a kategoriemi */
+}
+
+.topbar-left .logo{
+  align-items: center;       /* vertikální centrování */
+justify-content: left   !important;
+  max-height: 40px;
+  width: auto;
+}
+
+/* kategorie */
+.categories {
+  display: flex;
+  gap: 20px;
+  align-items: center;       /* vertikální centrování tlačítek s logem */
+}
+
+
+.category-btn {
+  text-decoration: none;
+  color: #cda45e;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.category-btn.active {
+  background: #cda45e;
+  color: white;
+}
+
+/* Hamburger - mobil */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #cda45e;
+}
+
+/* Mobilní rozbalovací menu */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 60px; /* pod topbarem */
+  background: #191919;
+  padding: 10px;
+  border-top: 1px solid #cda45e;
+}
+
+.mobile-menu .category-btn {
+  width: 100%;
+  text-align: center;
+}
+
+/* Produkty - desktop */
+.products-grid {
+  margin-right: 350px; /* prostor pro košík */
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 20px;
+  background: #191919;
+}
+
+.product {
+  background: #000000;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  padding: 12px;
+  display: flex;
+  flex-direction: row; /* desktop */
+  align-items: center;
+  gap: 10px;
+}
+
+.product img {
+  width: 50%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.product .info {
+  flex: 1;
+}
+
+.product h3 {
+  color: #cda45e;
+}
+
+.product .price {
+  font-weight: bold;
+  color: white;
+}
+
+.product button {
+  background: #cda45e;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 35px;
+  font-weight: bold;
+}
+
+p, .price {
+  color: white;
+}
+
+/* Obsah */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+section h2 {
+  margin-bottom: 30px;
+  color:#cda45e;
+}
+
+/* Košík */
+.cart {
+  position: fixed;   /* pevně vpravo */
+  top: 70px;         
+  right: 20px;       
+  width: 280px;      
+  max-height: calc(100vh - 90px); 
+  overflow-y: auto;  
+  background: #1919198c;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 900;     
+}
+
+.cart h3 {
+  margin-top: 0;
+  color:#cda45e;
+}
+
+.cart-item {
+  color:white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.cart-item button.remove {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  color: #c0392b;
+}
+
+.total {
+  color: white;
+}
+
+#clear-cart, #checkout-btn {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#clear-cart {
+  background: #c0392b;
+  color: white;
+  border: none;
+}
+
+#checkout-btn {
+  background: #cda45e;
+  color: white;
+  border: none;
+}
+
+/* Modaly */
+.modal {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  color:rgb(0, 0, 0);
+  background: white;
+  padding: 40px 60px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 300px;
+}
+
+.modal-buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.modal-buttons button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#modal-yes {
+  background: #c0392b;
+  color: white;
+}
+
+#modal-no {
+  background: #ccc;
+}
+
+#optionModal .modal-buttons {
+  flex-direction: column;
+  gap: 10px;
+}
+
+#optionModal .modal-buttons button.reject {
+  background: #ccc;
+}
+
+#optionModal .modal-buttons button.accept {
+  background: #cda45e;
+  color: white;
+}
+
+/* Checkout modal */
+#checkoutModal .modal-content {
+  max-width: 400px;
+  padding: 30px;
+}
+
+#checkoutModal input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+#checkoutModal button[type="submit"] {
+  background: #cda45e;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#checkoutModal button#checkout-cancel {
+  background: #ccc;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+/* Read more */
+.read-more-text .more-text {
+  display: none;
+}
+
+.read-more-btn {
+  justify-content: center;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin-top: 5px;
+  border-radius: 5px;
+}
+
+.read-more-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ============================
+   Media queries pro mobil
+============================ */
+@media (max-width: 1023px) {
+  /* grid a produkty */
+  .products-grid {
+    grid-template-columns: 1fr !important;
+    margin-right: 0;
+    padding: 10px;
+  }
+
+  .product {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .product img {
+    width: 100%;
+  }
+
+  /* Hamburger menu */
+  .categories {
+    display: none; /* desktop menu skryté */
+  }
+  .hamburger {
+    display: block;
+    font-size: 24px;
+    cursor: pointer;
+    color: #cda45e;
+  }
+  .mobile-menu {
+    display: none; /* JS přepíná */
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 60px;
+    background: #191919;
+    padding: 10px;
+    border-top: 1px solid #cda45e;
+  }
+
+  .mobile-menu .category-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Košík - pevný, odsazený obsah */
+  .cart {
+    width: 260px; 
+    right: 10px; 
+    top: 70px;
+  }
+
+  /* obsah odsazený, aby nepřekrýval košík */
+  .content, .products-grid {
+    margin-right: 280px; /* šířka košíku + padding */
+  }
+
+  /* Tlačítka full-width */
+  button, .category-btn {
+    width: 100%;
+    font-size: 18px;
+    padding: 12px;
+    margin-top: 8px;
+  }
+}

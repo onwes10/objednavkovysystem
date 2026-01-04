@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M&K Burger</title>
+  <link rel="stylesheet" href="static/style.css">
+  <link href="img/favicon.png" rel="icon">
+</head>
+<body>
+
+<header class="topbar">
+
+  <!-- Levá část: logo -->
+  <div class="topbar-left">
+    <img src="img/favicon.png" alt="Logo" class="logo">
+  </div>
+
+  <!-- Střed: kategorie -->
+  <div class="topbar-center">
+    <div class="categories">
+      <a href="#nejcasteji" class="category-btn">Nejčastěji objednávané</a>
+      <a href="#burgery" class="category-btn">Burgers</a>
+      <a href="#menu" class="category-btn">Burgers Menu</a>
+      <a href="#prilohy" class="category-btn">Přílohy</a>
+      <a href="#omacky" class="category-btn">Omáčky</a>
+      <a href="#napoje" class="category-btn">Nápoje</a>
+    </div>
+  </div>
+
+  <!-- Pravá část: hamburger -->
+  <div class="topbar-right">
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </div>
+</header>
+
+<!-- Mobilní rozbalovací menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#nejcasteji" class="category-btn">Nejčastěji objednávané</a>
+  <a href="#burgery" class="category-btn">Burgers</a>
+  <a href="#menu" class="category-btn">Burgers Menu</a>
+  <a href="#prilohy" class="category-btn">Přílohy</a>
+  <a href="#omacky" class="category-btn">Omáčky</a>
+  <a href="#napoje" class="category-btn">Nápoje</a>
+</div>
+
+
+
+<div class="layout">
+<div class="read-more-container"
+  <!-- PRODUKTY -->
+  <main class="content">
+
+<section id="nejcasteji">
+  <h2>Nejčastěji objednávané</h2>
+
+  <div class="products-grid">
+
+    <div class="product" data-name="M&K Smoky Legend Menu" data-price="339" data-category="menu">
+      <img src="img/burgertry.jpeg" alt="Smoky Legend Menu">
+      <div class="info">
+        <h3>M&K Smoky Legend Menu</h3>
+        <p>
+          M&K Smoky Legend 150g hovězího masa
+          <span class="more-text" style="display:none;">
+            , slanina, cheddar, gouda, karamelizovaná cibulka, polníček, M&K BBQ + hranolky (1,3,7,10)
+          </span>
+          <button class="read-more-btn" type="button">Zobrazit více</button> </p>      
+      </div>
+      <div class="bottom">
+        <span class="price">339 Kč</span>
+        <button class="add">+</button>
+      </div>
+    </div>
+
+      <div class="product" data-name="M&K Classic Menu" data-price="329" data-category="menu">
+        <img src="img/burgertry.jpeg" alt="M&K Classic Burger">
+        <div class="info">
+          <h3>M&K Classic Menu</h3>
+          <p>M&K Classic 150g Hovězí masa <span class="more-text" style="display:none;">, cheddar, salát, rajče, nakládačka, slanina, polníček, M&K sauce + hranolky (1,3,7,10) </span><button class="read-more-btn" type="button">Zobrazit více</button> </p>
+        </div>
+      <div class="bottom">
+        <span class="price">339 Kč</span>
+        <button class="add">+</button>
+      </div>
+	  </div>
+
+      <div class="product" data-name="M&K Double cheese smash menu" data-price="359" data-category="menu">
+        <img src="img/burgertry.jpeg" alt="M&K Double Cheese Smash Burger">
+        <div class="info">
+          <h3>M&K Double Cheese Smash Menu</h3>
+          <p>M&K Double Cheese Smash 2x 75g hovězího masa <span class="more-text" style="display:none;">, cheddar, polníček, rajče, nakládačka, salát, M&K bacon + hranolky (1,3,7,10) </span><button class="read-more-btn" type="button">Zobrazit více</button>
+          </p>
+        </div>
+      <div class="bottom">
+        <span class="price">339 Kč</span>
+        <button class="add">+</button>
+      </div>
+	  </div>
+    </section>
+
+    <section id="burgery">
+      <h2>Burgers</h2>
+	  <div class="products-grid">
+
+      <div class="product" data-name="M&K Classic Burger" data-price="264" data-menu-price="329" data-category="burger">
+        <img src="img/burger1.jpg" alt="Classic Burger">
+        <div class="info">
+          <h3>M&K Classic Burger</h3>
+          <p>M&K 150g Hovězího masa <span class="more-text" style="display:none;">, cheddar, salát, rajče, nakládaná okurka, slanina, polníček, M&K Sauce (1,3,7,10) </span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">264 Kč</span>
+        <button class="add">+</button>
+      </div>
+
+      <div class="product" data-name="M&K Smoky Legend" data-price="274" data-menu-price="339"data-category="burger">
+        <img src="img/burger2.jpg" alt="M&K Smoky Legend Burger">
+        <div class="info">
+          <h3>M&K Smoky Legend </h3>
+          <p>M&K 150g Hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, gouda, karamelizovaná cibulka, polníček, M&K BBQ omáčka (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">274 Kč</span>
+        <button class="add">+</button>
+      </div>
+
+      <div class="product" data-name="M&K Inferno" data-price="274" data-menu-price="339"data-category="burger">
+        <img src="img/burger3.jpg" alt="Cheesy Inferno">
+        <div class="info">
+          <h3>M&K Inferno</h3>
+          <p>M&K Inferno 150g Hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, karamelizovaná cibulka, jalapeños, salát, polníček, M&K Spicy (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">274 Kč</span>
+        <button class="add">+</button>
+      </div>
+
+      <div class="product" data-name="M&K Cheesy Inferno" data-price="294" data-menu-price="359"data-category="burger">
+        <img src="img/burger3.jpg" alt="Cheesy Inferno">
+        <div class="info">
+          <h3>M&K Cheesy Inferno</h3>
+          <p>M&K Cheesy Inferno 150g Hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, karamelizovaná cibulka, jalapeños, salát, polníček, cheddarová omáčka,M&K Spicy (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">294 Kč</span>
+        <button class="add">+</button>
+      </div>
+		</div>
+    </section>
+
+    <section id="menu">
+      <h2>Menu</h2>
+<div class="products-grid">
+      <div class="product" data-name="M&K Classic Menu" data-price="329" data-category="menu">
+        <img src="img/menu1.jpg" alt="Classic Menu">
+        <div class="info">
+          <h3>M&K Classic Menu</h3>
+          <p>M&K Classic 150g hovězího masa <span class="more-text" style="display:none;">, cheddar, salát, rajče, nakládačka, slanina, polníček, M&K sauce + hranolky (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">329 Kč</span>
+        <button class="add">+</button>
+      </div>
+
+      <div class="product" data-name="M&K Smoky Legend Menu" data-price="339" data-category="menu">
+        <img src="img/menu2.jpg" alt="Smoky Legend Menu">
+        <div class="info">
+          <h3>M&K Smoky Legend Menu</h3>
+          <p>M&K Smoky Legend 150g hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, gouda, karamelizovaná cibulka, polníček, M&K BBQ + hranolky (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">339 Kč</span>
+        <button class="add">+</button>
+		</div>
+        <div class="product" data-name="M&K Smoky Legend Menu" data-price="339" data-category="menu">
+        <img src="img/menu2.jpg" alt="Smoky Legend Menu">
+        <div class="info">
+          <h3>M&K Inferno Menu</h3>
+          <p>M&K Inferno 150g hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, karamelizovaná cibulka, jalapeňos, salát, polníček, M&K spicy + hranolky (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">339 Kč</span>
+        <button class="add">+</button>
+		</div>
+        <div class="product" data-name="M&K Smoky Legend Menu" data-price="359" data-category="menu">
+        <img src="img/menu2.jpg" alt="Smoky Legend Menu">
+        <div class="info">
+          <h3>M&K Cheesy Inferno Menu</h3>
+          <p>M&K Cheesy Inferno 150g hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, karamelizovaná cibulka, jalapeňos, salát, cheddarová omáčka, polníček, M&K spicy + hranolky (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">359 Kč</span>
+        <button class="add">+</button>
+		</div> 
+		
+		        <div class="product" data-name="M&K Smoky Legend Menu" data-price="329" data-category="menu">
+        <img src="img/menu2.jpg" alt="Smoky Legend Menu">
+        <div class="info">
+          <h3>M&K Sweet Beast Menu</h3>
+          <p>M&K Sweet Beast 150g hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, karamelizovaná cibulka, jablko, polníček, M&K Honey sauce + hranolky (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">329 Kč</span>
+        <button class="add">+</button>
+		</div> 
+
+
+        <div class="product" data-name="M&K Smoky Legend Menu" data-price="359" data-category="menu">
+        <img src="img/menu2.jpg" alt="Smoky Legend Menu">
+        <div class="info">
+          <h3>M&K Cheesy Inferno Menu</h3>
+          <p>M&K Cheesy Inferno Menu 150g hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, karamelizovaná cibulka, jalapeňos, salát, cheddarová omáčka, polníček, M&K spicy + hranolky (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">359 Kč</span>
+        <button class="add">+</button>
+		</div> 
+
+
+        <div class="product" data-name="M&K Smoky Legend Menu" data-price="359" data-category="menu">
+        <img src="img/menu2.jpg" alt="Smoky Legend Menu">
+        <div class="info">
+          <h3>M&K Cheesy Inferno Menu</h3>
+          <p>M&K Cheesy Inferno Menu 150g hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, karamelizovaná cibulka, jalapeňos, salát, cheddarová omáčka, polníček, M&K spicy + hranolky (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">359 Kč</span>
+        <button class="add">+</button>
+		</div> 
+
+
+        <div class="product" data-name="M&K Smoky Legend Menu" data-price="359" data-category="menu">
+        <img src="img/menu2.jpg" alt="Smoky Legend Menu">
+        <div class="info">
+          <h3>M&K Cheesy Inferno Menu</h3>
+          <p>M&K Cheesy Inferno Menu 150g hovězího masa <span class="more-text" style="display:none;">, slanina, cheddar, karamelizovaná cibulka, jalapeňos, salát, cheddarová omáčka, polníček, M&K spicy + hranolky (1,3,7,10)</span><button class="read-more-btn" type="button">Zobrazit více</button></p>
+        </div>
+        <span class="price">359 Kč</span>
+        <button class="add">+</button>
+		</div> 
+
+
+		</div>
+    </section>
+
+    <section id="prilohy">
+      <h2>Přílohy</h2>
+	  <div class="products-grid">
+
+      <div class="product" data-name="Hranolky s cheddarem" data-price="175">
+        <img src="img/fries1.jpg" alt="Hranolky s cheddarem">
+        <div class="info">
+          <h3>Hranolky s cheddarem</h3>
+          <p>Křupavé hranolky s omáčkou cheddar</p>
+        </div>
+        <span class="price">175 Kč</span>
+        <button class="add">+</button>
+      </div>
+
+      <div class="product" data-name="Cibulové kroužky" data-price="75">
+        <img src="img/onionrings.jpg" alt="Cibulové kroužky">
+        <div class="info">
+          <h3>Cibulové kroužky</h3>
+          <p>Obalené cibulové kroužky, smažené do zlatova</p>
+        </div>
+        <span class="price">75 Kč</span>
+        <button class="add">+</button>
+      </div>
+		</div>
+    </section>
+
+    <section id="napoje">
+      <h2>Nápoje</h2>
+		<div class="products-grid">
+      <div class="product" data-name="Cola 0.33 l" data-price="35">
+        <img src="img/cola.jpg" alt="Cola 0.33 l">
+        <div class="info">
+          <h3>Cola 0.33 l</h3>
+          <p>Sycený nápoj</p>
+        </div>
+        <span class="price">35 Kč</span>
+        <button class="add">+</button>
+      </div>
+
+      <div class="product" data-name="7UP 0.33 l" data-price="35">
+        <img src="img/7up.jpg" alt="7UP 0.33 l">
+        <div class="info">
+          <h3>7UP 0.33 l</h3>
+          <p>Sycený nápoj</p>
+        </div>
+        <span class="price">35 Kč</span>
+        <button class="add">+</button>
+      </div>
+		</div>
+    </section>
+
+  </main>
+
+  <!-- KOŠÍK -->
+  <aside class="cart">
+    <h3>Košík</h3>
+    <div id="cart-items"></div>
+    <div class="total">Celkem: <span id="total">0</span> Kč</div>
+    <button id="clear-cart">Vymazat košík</button>
+    <button id="checkout-btn">Objednat</button>
+  </aside>
+
+</div>
+
+<!-- Modaly -->
+<div id="deleteModal" class="modal">
+  <div class="modal-content">
+    <p id="modal-text">Opravdu chcete odstranit položku?</p>
+    <div class="modal-buttons">
+      <button id="modal-yes">Ano</button>
+      <button id="modal-no">Ne</button>
+    </div>
+  </div>
+</div>
+
+<div id="optionModal" class="modal">
+  <div class="modal-content">
+    <p id="optionText">Text otázky</p>
+    <div id="optionButtons" class="modal-buttons"></div>
+  </div>
+</div>
+
+<div id="optionModal" class="modal">
+  <div class="modal-content">
+    <p id="optionText" class="modal-text">Text otázky</p>
+    <div id="optionButtons" class="modal-buttons"></div>
+  </div>
+</div>
+
+<div id="menuModal" class="modal">
+  <div class="modal-content">
+    <p id="menuText">Chcete raději menu místo burgeru?</p>
+    <div class="modal-buttons">
+      <button id="menu-yes">Ano</button>
+      <button id="menu-no">Ne</button>
+    </div>
+  </div>
+</div>
+
+<div id="checkoutModal" class="modal">
+  <div class="modal-content">
+    <h3>Kontaktní údaje</h3>
+    <form id="checkout-form">
+      <input type="text" id="name" placeholder="Jméno" required>
+      <input type="tel" id="phone" placeholder="Telefon" required>
+      <input type="text" id="address" placeholder="Adresa" required>
+      <button type="submit">Pokračovat k platbě</button>
+      <button type="button" id="checkout-cancel">Zrušit</button>
+    </form>
+  </div>
+</div>
+
+<!-- Modal pro vymazání celého košíku -->
+<div id="clearModal" class="modal">
+  <div class="modal-content">
+    <p id="clear-text">Opravdu chcete vymazat celý košík?</p>
+    <div class="modal-buttons">
+      <button id="clear-yes">Ano</button>
+      <button id="clear-no">Ne</button>
+    </div>
+  </div>
+</div>
+
+
+<script src="static/cart.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+</div>
+</body>
+</html>
